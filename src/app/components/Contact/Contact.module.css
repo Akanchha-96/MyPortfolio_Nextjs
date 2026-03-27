@@ -1,0 +1,126 @@
+.contact {
+    padding: 80px 10%;
+    background: #1a1d24;
+    color: #fff;
+}
+.contact-title {
+    text-align: center;
+    font-size: 42px;
+    margin-bottom: 60px;
+}
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 50px;
+}
+.contact-pcard{
+    background: linear-gradient(145deg, #1f232c, #12141a);
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+.contact-fcard{
+    background: linear-gradient(145deg, #1f232c, #12141a);
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+    
+.contact-pcard h2{
+    margin: 10px 0 5px;
+}
+.contact-pcard h4{
+    color: #aaa;
+    margin-bottom: 15px;
+}
+.contact-pcard h5{
+    margin-top: 25px;
+    letter-spacing: 1px;
+}
+.contact-pcard p{
+    font-size: 14px;
+    line-height: 1.6;
+    color: #ccc;
+
+}
+.contact-fcard label {
+    font-size: 12px;
+    color: #aaa;
+    display: block;
+    margin-top: 15px;
+}
+
+.contact-fcard input,
+.contact-fcard textarea {
+    width: 100%;
+    background: #0f1116;
+    border: 1px solid #222;
+    padding: 12px;
+    border-radius: 6px;
+    color: #fff;
+    outline: none;
+    margin-top: 5px;
+}
+.contact-image{
+    width: 100%;
+    height: 230px;          
+    object-fit: cover;     
+    border-radius: 14px;
+    margin-bottom: 20px;
+}
+
+.contact-fcard textarea {
+    height: 120px;
+    resize: none;
+}
+
+.input-row {
+    display: flex;
+    gap: 20px;
+}
+
+.contact-fcard button {
+    margin-top: 25px;
+    width: 100%;
+    padding: 14px;
+    background: #0f1116;
+    color: #fff;
+    border: 1px solid #333;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-fcard button:hover {
+    background: #ff0055;
+}
+.find{
+    margin-top: 15px;
+    display: flex;
+    gap: 20px;
+}
+.find a{
+    width: 45px;                 
+    height: 45px;
+    border: 1px solid white;
+    display: flex;            
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+.find i {
+    font-size: 22px;           
+    color: white;
+    box-shadow: 2px;
+}
+
+.find i:hover{
+    color:red;
+}
+button:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px rgba(255,255,255,0.4);
+}
+.find a:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px rgba(255,255,255,0.4);
+}
